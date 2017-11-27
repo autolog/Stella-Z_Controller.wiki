@@ -1,1 +1,1 @@
-A Footer 👎 
+Autolog Stella-Z Controller
